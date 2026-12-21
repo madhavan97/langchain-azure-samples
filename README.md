@@ -104,11 +104,6 @@ These samples use Microsoft's latest AI platform and API:
 - **`langchain-azure-ai`** v1.1+ provides `AzureAIOpenAIApiChatModel` — the new LangChain integration class for Microsoft Foundry's Responses API.
 - **Streaming** is enabled for all models with `stream_usage=True`, so every response includes real-time token counts.
 
-## Credits
-
-Original project: [psn482/langchain-azure-samples](https://github.com/psn482/langchain-azure-samples).
-This repository is a copy kept by [madhavan97](https://github.com/madhavan97).
-
 ## License
 
 This project is for learning and demonstration purposes.
